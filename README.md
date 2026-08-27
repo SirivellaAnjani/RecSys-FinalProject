@@ -2,7 +2,7 @@
 
 A comparative study of four recommendation approaches — semantic retrieval, keyword-based RAG, hybrid LLM-RAG-Transformer, and fine-tuned BERT — for generating movie recommendations from multi-turn dialog context.
 
-**Authors:** Anjani Sirivella, Aanisha
+**Authors:** Anjani Sirivella, Aanisha Newaz
 
 ## Overview
 
